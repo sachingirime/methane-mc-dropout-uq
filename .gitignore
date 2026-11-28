@@ -1,0 +1,7 @@
+# checkpoints (download from Kaggle) and figure outputs
+*.pth
+uq_paper_figures/
+uq_theoretical_suite/
+uq_paper_final/
+__pycache__/
+.ipynb_checkpoints/

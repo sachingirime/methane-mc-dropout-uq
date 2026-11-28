@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Beyond Accuracy: A Monte Carlo Dropout Framework for Decomposing Predictive Uncertainty in Multi-Modal Methane Plume Segmentation"
+authors:
+  - family-names: Giri
+    given-names: Sachin
+  - family-names: Chen
+    given-names: YangQuan
+doi: "10.1109/IGARSS60577.2026.11730678"
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Accuracy: A Monte Carlo Dropout Framework for Decomposing Predictive Uncertainty in Multi-Modal Methane Plume Segmentation"
+  authors:
+    - family-names: Giri
+      given-names: Sachin
+    - family-names: Chen
+      given-names: YangQuan
+  collection-title: "IGARSS 2026 - 2026 IEEE International Geoscience and Remote Sensing Symposium"
+  publisher:
+    name: IEEE
+  start: 4133
+  end: 4137
+  year: 2026
+  month: 8
+  doi: "10.1109/IGARSS60577.2026.11730678"
