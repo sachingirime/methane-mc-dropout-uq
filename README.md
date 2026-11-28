@@ -11,6 +11,7 @@ University of California, Merced
 [![Paper](https://img.shields.io/badge/DOI-10.1109%2FIGARSS60577.2026.11730678-blue)](https://doi.org/10.1109/IGARSS60577.2026.11730678)
 [![Dataset](https://img.shields.io/badge/Dataset-STARCOP%20(Zenodo)-2C7BB6)](https://zenodo.org/records/7863343)
 [![Model](https://img.shields.io/badge/Model-Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/models/sachingiri348/multi-modal-methane-detection)
+[![Colab](https://img.shields.io/badge/Open%20in-Colab-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1cKmxbpOJteIUZGVqfd_Q12edce_SR5n5?usp=sharing)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.5-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 
 </div>
@@ -62,7 +63,7 @@ pip install -r requirements.txt
 
 1. Download the [STARCOP dataset](https://zenodo.org/records/7863343) (`STARCOP_test/` and `test.csv`). Point `TEST_ROOTS` and `CSV_PATH` / `TEST_CSV_PATH` in each cell to your copy; the notebook uses `/hdd/starcop`.
 2. Download `multimodal_fotv_a_1.2_w_0.05_generator_optimized_v2.pth` from [Kaggle Models](https://www.kaggle.com/models/sachingiri348/multi-modal-methane-detection) and place it next to the notebook.
-3. Run [`UQ_final.ipynb`](UQ_final.ipynb):
+3. Run [`UQ_final.ipynb`](UQ_final.ipynb), or open it in [Colab](https://colab.research.google.com/drive/1cKmxbpOJteIUZGVqfd_Q12edce_SR5n5?usp=sharing):
 
 | Cell | Output |
 |---|---|
@@ -78,6 +79,7 @@ We re-ran the notebook on the released checkpoint. The figure cells and the tabl
 - **Table I cell.** This gates per pixel with *T* = 10 passes, and its calibration returns **τ = NaN**. Under fp16 autocast some MC samples are exactly 0 or 1, so the entropy terms hit 0·log 0 = NaN, and `np.percentile` returns NaN. Because `epistemic < NaN` is always false, the gate reduces to keeping pixels whose mean probability exceeds 0.75.
 - **Re-run values.** The re-run gives FPR 2.29, detection 98.25 (strong) and 87.96 (weak), and AUPRC 74.74. The paper reports 87.04 and 74.47; MC dropout is not seeded, so these vary slightly from run to run.
 - **Calibration data.** All cells calibrate τ on STARCOP test tiles (the table cell uses the first 20 test batches), because STARCOP has no separate validation split. The paper describes calibration on a validation set.
+- **Colab copy.** The Colab notebook has a single "Final Visualization Suite" cell for Figs. 3 & 4, where this repository's notebook has two "Fused Visualization Suite" cells. The other code cells, including the Table I cell, are identical.
 - **Column names.** "Det." is a detection rate: the fraction of plume tiles with more than 10 predicted pixels and at least 1 pixel of overlap with the label. Our IFAC paper reports the same numbers under the name F1s/F1w.
 
 ## Citation
