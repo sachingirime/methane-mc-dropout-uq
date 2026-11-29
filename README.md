@@ -11,6 +11,7 @@ University of California, Merced
 [![Paper](https://img.shields.io/badge/DOI-10.1109%2FIGARSS60577.2026.11730678-blue)](https://doi.org/10.1109/IGARSS60577.2026.11730678)
 [![Dataset](https://img.shields.io/badge/Dataset-STARCOP%20(Zenodo)-2C7BB6)](https://zenodo.org/records/7863343)
 [![Model](https://img.shields.io/badge/Model-Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/models/sachingiri348/multi-modal-methane-detection)
+[![Hugging Face](https://img.shields.io/badge/Model-Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/girisachin248/methane-crossattn-fotv)
 [![Colab](https://img.shields.io/badge/Open%20in-Colab-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1cKmxbpOJteIUZGVqfd_Q12edce_SR5n5?usp=sharing)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.5-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 
@@ -62,7 +63,7 @@ pip install -r requirements.txt
 ```
 
 1. Download the [STARCOP dataset](https://zenodo.org/records/7863343) (`STARCOP_test/` and `test.csv`). Point `TEST_ROOTS` and `CSV_PATH` / `TEST_CSV_PATH` in each cell to your copy; the notebook uses `/hdd/starcop`.
-2. Download `multimodal_fotv_a_1.2_w_0.05_generator_optimized_v2.pth` from [Kaggle Models](https://www.kaggle.com/models/sachingiri348/multi-modal-methane-detection) and place it next to the notebook.
+2. Download `multimodal_fotv_a_1.2_w_0.05_generator_optimized_v2.pth` from [Kaggle Models](https://www.kaggle.com/models/sachingiri348/multi-modal-methane-detection) or [Hugging Face](https://huggingface.co/girisachin248/methane-crossattn-fotv) and place it next to the notebook.
 3. Run [`UQ_final.ipynb`](UQ_final.ipynb), or open it in [Colab](https://colab.research.google.com/drive/1cKmxbpOJteIUZGVqfd_Q12edce_SR5n5?usp=sharing):
 
 | Cell | Output |
